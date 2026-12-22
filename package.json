@@ -1,0 +1,44 @@
+{
+  "name": "ucp-acp-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and library to validate Google UCP (/.well-known/ucp), OpenAI/Stripe ACP manifests, robots.txt AI search rules, and live OAI-SearchBot edge reachability.",
+  "type": "module",
+  "main": "./src/validator.mjs",
+  "bin": {
+    "ucp-acp-validator": "./bin/ucp-acp-validator.mjs"
+  },
+  "scripts": {
+    "test": "node ./test/validator.test.mjs"
+  },
+  "keywords": [
+    "ucp",
+    "acp",
+    "universal-commerce-protocol",
+    "agentic-commerce",
+    "stripe-acp",
+    "openai-acp",
+    "woocommerce",
+    "ecommerce",
+    "ai-shopping",
+    "well-known"
+  ],
+  "author": "ProtocolCart <support@protocolcart.com> (https://protocolcart.com)",
+  "license": "MIT",
+  "homepage": "https://protocolcart.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jason11758/ucp-acp-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jason11758/ucp-acp-validator/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
